@@ -1,0 +1,19 @@
+.product-list {
+  width: 60%;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-list li {
+  background: #f8f8f8;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+}
